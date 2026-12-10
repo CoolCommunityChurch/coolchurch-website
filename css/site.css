@@ -217,9 +217,16 @@ a.card:hover { border-color: var(--blue); transform: translateY(-2px); }
 .staff details { margin-top: 8px; }
 .staff summary { cursor: pointer; font-weight: 700; color: var(--blue); }
 .staff details p { margin: 10px 0 0; font-size: .97rem; }
-/* Youth page: two leader cards, centered, bios always shown */
-@media (min-width: 900px) { .youth-team .card:first-child { grid-column: 2 / span 2; } }
-.youth-team .body > p:not(.role) { margin: 12px 0 0; font-size: .97rem; }
+/* Youth page: compact leader cards, small round photo, bio in a dropdown */
+.team-mini.section { padding-top: 48px; padding-bottom: 48px; }
+.team-mini .grid { margin-top: 18px; max-width: 860px; align-items: start; }
+.team-mini .card { display: flex; gap: 18px; align-items: flex-start; padding: 18px 20px; }
+.team-mini img { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: center 25%; flex: none; }
+.team-mini h3 { margin: 4px 0 2px; }
+.team-mini .role { color: var(--steel); font-weight: 700; margin: 0 0 4px; }
+.team-mini details { margin-top: 8px; }
+.team-mini summary { cursor: pointer; font-weight: 700; color: var(--blue); }
+.team-mini details p { margin: 10px 0 0; font-size: .97rem; }
 
 .quote { font-size: 1.15rem; font-style: italic; color: var(--steel); }
 
