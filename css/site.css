@@ -217,6 +217,9 @@ a.card:hover { border-color: var(--blue); transform: translateY(-2px); }
 .staff details { margin-top: 8px; }
 .staff summary { cursor: pointer; font-weight: 700; color: var(--blue); }
 .staff details p { margin: 10px 0 0; font-size: .97rem; }
+/* Youth page: two leader cards, centered, bios always shown */
+@media (min-width: 900px) { .youth-team .card:first-child { grid-column: 2 / span 2; } }
+.youth-team .body > p:not(.role) { margin: 12px 0 0; font-size: .97rem; }
 
 .quote { font-size: 1.15rem; font-style: italic; color: var(--steel); }
 
